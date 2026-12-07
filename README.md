@@ -38,7 +38,7 @@ Dieses Repository enthält **nur die Installer und die Änderungsliste**. Instal
 
 - Sag in Worten, was gebaut oder geprüft werden soll – der Assistent arbeitet direkt am offenen Projekt, jede Änderung lässt sich mit Strg+Z zurücknehmen.
 - **Claude** über ein bestehendes Claude-Abo (ohne API-Schlüssel), oder **lokal** mit einem freien Modell auf deinem Rechner: ohne Internet, ohne Kosten. BoardLab prüft die Grafikkarte und richtet alles mit einem Klick ein – auch auf kleineren Karten (z. B. 6 GB: Qwen3 4B).
-- **Fachwissen:** 24 geprüfte Themen zu Bauteilen, Schaltungen, Layout, EMV, Thermik und Fertigung, dazu eigene Unterlagen (PDF-Datenblätter) und Korrekturen. Das lokale Modell lässt sich kurz, gründlich oder im Dauerlauf anlernen; das Gelernte übersteht Updates.
+- **Fachwissen:** 24 Themen zu Bauteilen, Schaltungen, Layout, EMV, Thermik und Fertigung, dazu eigene Unterlagen (PDF-Datenblätter) und Korrekturen. Das lokale Modell lässt sich kurz, gründlich oder im Dauerlauf anlernen; das Gelernte übersteht Updates.
 
 ![Lokale KI einrichten: Rechner prüfen, Modell vorschlagen](bilder/assistant-local.jpg)
 
@@ -46,4 +46,5 @@ Dieses Repository enthält **nur die Installer und die Änderungsliste**. Instal
 
 - Läuft unter Windows 10/11 (64 Bit).
 - Projekte und Einstellungen bleiben auf deinem Rechner. Mit lokaler KI verlässt nichts den Rechner.
-- Der Quellcode ist nicht öffentlich. Fragen und Fehler bitte direkt an den Herausgeber.
+- Quellcode, Anleitung zum Bauen und Stand der Entwicklung: [aknodebugs/BoardLab](https://github.com/aknodebugs/BoardLab). Fragen und Fehler bitte dort als [Issue](https://github.com/aknodebugs/BoardLab/issues).
+- Lizenz: © 2026 aknodebugs, alle Rechte vorbehalten; Installieren, Ausprobieren und Begutachten (auch in Lehre und Prüfung) sind erlaubt – Einzelheiten in der [LICENSE](https://github.com/aknodebugs/BoardLab/blob/main/LICENSE). Der Installer enthält einen Auszug der KiCad-Bibliotheken (CC-BY-SA 4.0 mit Ausnahme) und die Lizenzen der gebündelten Open-Source-Pakete.
